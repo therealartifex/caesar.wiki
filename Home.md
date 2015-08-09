@@ -23,4 +23,5 @@ CAESAR will compare both the 'first run' information and the 2FA data on start a
 
 In most cases, yes. Only the account code that was used to encrypt the files can decrypt them. An attacker would have to know your password and have physical access to your computer in order to decipher your files.
 
-> "
+> "Would I be able to access my files again?"
+

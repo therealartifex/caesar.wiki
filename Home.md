@@ -28,4 +28,5 @@ In most cases, yes. Only the account code that was used to encrypt the files can
 Yes, under two conditions: 
 - The backup account data has not been tampered with
 - You remember your backup code
+
 If either of these conditions are not met, you will no longer be able to access any encrypted files you may have. But then, neither will anyone else.

@@ -15,8 +15,8 @@ CAESAR will compare both the 'first run' information and the 2FA data on start a
 |:----------:|:---------:|------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | true | false | Initial startup | CAESAR will generate a new account code for the user,  and walk them through adding it to their device. Alternatively, the user can opt  to import a backup account file into the application, should they possess one. In either case, normal operation commences once the account is set up. |
 | false | true | Normal usage | CAESAR proceeds with normal operation. |
-| false | false | Alteration by a malicious entity; user ingorance/error | The 2FA data has been erased or corrupted. CAESAR will begin the backup  process, if the user remembers the backup code supplied to them when they  first created the account. If they do not have the backup code, they will have to create a new account code; all files currently encrypted will be indecipherable  at this point. |
-| true | true | External modification | 2FA data exists, but CAESAR thinks that this is its first run. Either the 'first run'  flag was manually set to 'true' after the first run, or 2FA data was inserted before  the first run. CAESAR will alert the user of this anomaly, and ask whether to accept the 2FA data in the file. If the user chooses to accept the data, operation proceeds as normal. If not, a new account code is generated. |
+| false | false | Alteration by a malicious entity; user ingorance/error | The 2FA data has been erased or corrupted. CAESAR will begin the backup  process, if the user remembers the backup code supplied to them when they  first created the account. If they do not have the backup code, they will have to create a new account code; all files currently encrypted will be indecipherable at this point. |
+| true | true | External modification | 2FA data exists, but CAESAR thinks that this is its first run. Either the 'first run' flag was manually set to 'true' after the first run, or 2FA data was inserted before  the first run. CAESAR will alert the user of this anomaly, and ask whether to accept the 2FA data in the file. If the user chooses to accept the data, operation proceeds as normal. If not, a new account code is generated. |
 
 ## Data security
 > "What if someone deletes my existing 2FA data and changes the account code, are my encrypted files still safe?"
@@ -25,3 +25,7 @@ In most cases, yes. Only the account code that was used to encrypt the files can
 
 > "Would I be able to access my files again?"
 
+Yes, under two conditions: 
+- The backup account data has not been tampered with
+- You remember your backup code
+If either of these conditions are not met, you will no longer be able to access any encrypted files you may have. But then, neither will anyone else.

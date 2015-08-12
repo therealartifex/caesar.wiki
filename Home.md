@@ -29,4 +29,6 @@ Yes, under two conditions:
 - The backup account data has not been tampered with
 - You remember your backup code
 
-If either of these conditions are not met, you will no longer be able to access any encrypted files you may have. But then, neither will anyone else.
+If either of these conditions are not met, you will no longer be able to access any encrypted files you may have. But then, neither will anyone else. This project is being developed on the principle of the CIA triad:
+
+![CIA_triad](https://blog.sucuri.net/wp-content/uploads/2010/06/cia.gif)
